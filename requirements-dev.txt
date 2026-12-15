@@ -16,7 +16,7 @@ coverage==7.16.2
     # via pytest-cov
 distlib==0.4.3
     # via virtualenv
-filelock==4.2.0
+filelock==4.6.1
     # via
     #   python-discovery
     #   virtualenv
@@ -80,7 +80,7 @@ typing-extensions==4.16.0
     # via
     #   -c requirements.txt
     #   mypy
-virtualenv==21.14.7
+virtualenv==21.17.5
     # via pre-commit
 wheel==0.48.0
     # via pip-tools
@@ -88,5 +88,5 @@ wheel==0.48.0
 # The following packages are considered to be unsafe in a requirements file:
 pip==26.2.1
     # via pip-tools
-setuptools==84.0.0
+setuptools==84.2.1
     # via pip-tools

@@ -11,7 +11,9 @@ attrs==26.1.0
 donfig==0.8.1.post1
     # via zarr
 google-crc32c==1.9.0
-    # via zarr
+    # via
+    #   timeseries-zarr
+    #   zarr
 h5py==3.16.0
     # via
     #   hdmf
@@ -26,7 +28,9 @@ jsonschema-specifications==2025.9.1
 msgspec==0.22.0
     # via zarr
 numcodecs==0.17.0
-    # via zarr
+    # via
+    #   timeseries-zarr
+    #   zarr
 numpy==2.5.4
     # via
     #   h5py
@@ -65,11 +69,11 @@ ruamel-yaml==0.19.1
     # via hdmf
 six==1.17.0
     # via python-dateutil
-timeseries-zarr==0.1.0a2
+timeseries-zarr==0.1.0a14
     # via
     #   -r requirements.in
     #   timeseries-zarr-nwb
-timeseries-zarr-nwb @ git+https://github.com/Pennsieve/timeseries-zarr-nwb.git@19ee2d9f6ab0b6ccc87e155fc9df0b98652d1cc9
+timeseries-zarr-nwb @ git+https://github.com/Pennsieve/timeseries-zarr-nwb.git@726f97601075ac762184a5b1c7b5347887ef04cb
     # via -r requirements.in
 typing-extensions==4.16.0
     # via

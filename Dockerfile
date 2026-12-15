@@ -10,4 +10,7 @@ COPY timeseries_zarr_nwb_processor/ /app/timeseries_zarr_nwb_processor
 
 ENV PYTHONPATH=/app
 
+# The workflow runs the image as a user with no writable home directory.
+ENV XDG_CACHE_HOME=/tmp/.cache
+
 CMD ["python3.12", "-m", "timeseries_zarr_nwb_processor"]

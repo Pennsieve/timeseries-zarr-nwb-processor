@@ -27,7 +27,7 @@ jsonschema-specifications==2025.9.1
     # via jsonschema
 msgspec==0.22.0
     # via zarr
-numcodecs==0.17.0
+numcodecs==0.17.1
     # via
     #   timeseries-zarr
     #   zarr
